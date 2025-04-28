@@ -2,4 +2,4 @@
 Aquí se muestran todas las secciones implementadas.
 
 ## Índice de navegación
-[Explicación del proyecto](/proyecto.md)
+[Explicación del proyecto](./Proyecto.md)
